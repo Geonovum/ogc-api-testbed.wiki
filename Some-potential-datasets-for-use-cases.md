@@ -1,0 +1,6 @@
+KOOP houdt een erg mooie dataset bij waarin nauwkeurig de diverse overheids organisatie en hun relaties bijgehouden worden https://standaarden.overheid.nl/owms/4.0/doc/waardelijsten. CBS heeft voor veel van deze gebieden ook de bijbehorende geometrie in de [dataset gebiedsindelingen](https://nationaalgeoregister.nl/geonetwork/srv/dut/catalog.search#/metadata/effe1ab0-073d-437c-af13-df5c5e07d6cd). Door de cbs dataset aan te bieden als ogc-features en per gebied een wederzijdse link aan te brengen zijn beide datasets in combinatie te ontsluiten. 
+
+Een erg mooie dataset om via ogc-api-features te ontsluiten is https://www.vngrealisatie.nl/producten/open-meldingen-openbare-ruimte, ogc-api features leent zich goed om te filteren op periode en gebied, geeft van iedere melding een html representatie die door zoekmachines opgepikt wordt en biedt mogelijkheden om te interacteren door extra methodes toe te voegen, zoals up/down voten van een melding en afhandeling opvolgen.
+
+Dit is een aardige dataset om als ogc-api-features te ontsluiten: https://data.overheid.nl/dataset/open-data-ontwikkelingssamenwerking. Het huidige xml formaat leent zich slecht in generieke tools als excel/qgis.Het is mogelijk de dataset op periode en coördinaat te doorzoeken. Er wordt vanuit features gelinked naar andere web pagina’s (doet het altijd goed in html display van een feature). 
+
