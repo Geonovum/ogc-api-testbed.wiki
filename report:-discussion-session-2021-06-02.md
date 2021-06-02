@@ -3,10 +3,12 @@ Idea of this report is to use it as input for the final report
 
 ## Agenda/Tasks:
 
-New services to add:
 - GeoHealthCheck is used to evaluate the availability and complience of deployed endpoints.
 - Portainer is a tool to monitor running containers, for example to check the log file of a container
 - Postgres + PGAdmin can offer data storage for various containers, to see how we can manage tiff files (webdav?)
+- LDPRoxy has been merged, optimise logging, latest software with bugfix is not yet available, postpone
+- GeoServer, review PR, try to merge
+- Discuss data strategy
 
 Various products offer opportunity to configure new services using a web api (ldproxy, geoserver). Using the web ui to configure services, xml files are created on the server. It's important to understand that such an approach typically conflicts with maintaining a configuration in github and activate it as part of the deployment process.
 
